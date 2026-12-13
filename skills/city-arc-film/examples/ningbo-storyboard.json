@@ -1,0 +1,199 @@
+{
+  "project": "发现宁波｜致敬Claude宣传片（城市弧度）",
+  "resolution": [1920, 1080],
+  "fps": 30,
+  "arc": {
+    "cx": 960,
+    "cy": 1800,
+    "radius": 1280,
+    "apex_y": 520,
+    "edge_y": 953
+  },
+  "ending": {
+    "title_cn": "中国·宁波",
+    "subtitle_cn": "书藏古今  港通天下",
+    "seal_cn": "甬城"
+  },
+  "shots": [
+    {
+      "id": "01",
+      "title_cn": "东钱湖",
+      "title_en": "DONGQIAN LAKE",
+      "chapter": "入画立规",
+      "duration_sec": 1.4,
+      "arc_subject": "航拍俯视东钱湖陶公堤/小普陀弧形水上长堤与苍翠绿岛",
+      "text_color": "light",
+      "i2v_prompt": "Static locked-off overhead drone camera, zero camera movement. Gentle golden morning ripples softly shimmer across the misty calm surface of Dongqian Lake, faint mist drifting slowly over the green tree canopy inside the curved stone causeway. Photorealistic 35mm film, serene dawn light."
+    },
+    {
+      "id": "02",
+      "title_cn": "慈溪杨梅",
+      "title_en": "CIXI BAYBERRY",
+      "chapter": "入画立规",
+      "duration_sec": 1.2,
+      "arc_subject": "极致微距：一颗紫红深邃挂着晨露的慈溪杨梅顶部圆弧",
+      "text_color": "light",
+      "i2v_prompt": "Static locked-off macro lens camera, zero camera shake. A tiny crystal morning dewdrop slowly glistens and catches warm sunlight along the dark ruby textured curve of the fresh Cixi bayberry, soft green orchard leaves gently breathing out of focus in the upper background."
+    },
+    {
+      "id": "03",
+      "title_cn": "越窑青瓷",
+      "title_en": "YUE KILN CELADON",
+      "chapter": "入画立规",
+      "duration_sec": 1.1,
+      "arc_subject": "微距静物：唐宋秘色越窑青瓷圆润如玉的器身/碗口釉面弧线",
+      "text_color": "light",
+      "i2v_prompt": "Static locked-off studio macro camera, subtle soft shaft of natural window light slowly gliding across the silky jade-green glaze curve of the Yue Kiln celadon porcelain rim, tiny motes of dust floating calmly in the serene dark slate background."
+    },
+    {
+      "id": "04",
+      "title_cn": "天一阁",
+      "title_en": "TIANYI PAVILION",
+      "chapter": "书藏古今",
+      "duration_sec": 1.0,
+      "arc_subject": "前景古朴云纹青石拱雕上缘，虚化后景是天一阁飞檐与暖黄古灯庭院",
+      "text_color": "light",
+      "i2v_prompt": "Static locked-off telephoto camera, shallow depth of field. Warm amber paper lanterns gently sway in a light evening breeze in the softly blurred historic courtyard of Tianyi Pavilion behind the motionless carved ancient gray stone arch in the foreground."
+    },
+    {
+      "id": "05",
+      "title_cn": "南塘老街",
+      "title_en": "NANTANG OLD STREET",
+      "chapter": "书藏古今",
+      "duration_sec": 1.0,
+      "arc_subject": "前景江南素雅桐油纸伞圆润伞顶弧线，背景暮色暖灯青石老街与马头墙",
+      "text_color": "light",
+      "i2v_prompt": "Static locked-off camera, subtle cinematic ambient motion. Fine evening drizzle lightly shimmers and warm lanterns softly glow along the blurred traditional Jiangnan canal street behind the motionless bamboo-ribbed oiled paper umbrella dome in the foreground."
+    },
+    {
+      "id": "06",
+      "title_cn": "宁波博物馆",
+      "title_en": "NINGBO MUSEUM",
+      "chapter": "书藏古今",
+      "duration_sec": 0.9,
+      "arc_subject": "前景青砖旧瓦瓦爿墙弧形矮拱墙，背景王澍标志性瓦爿墙几何立面",
+      "text_color": "dark",
+      "i2v_prompt": "Static locked-off architectural camera, crisp late afternoon golden sunlight slowly shifting shadows and faint wisps of clouds drifting across the pale sky above the sculptural reclaimed-brick Wapan facade of Ningbo Museum."
+    },
+    {
+      "id": "07",
+      "title_cn": "宁波大剧院",
+      "title_en": "NINGBO GRAND THEATRE",
+      "chapter": "书藏古今",
+      "duration_sec": 0.9,
+      "arc_subject": "宁波大剧院标志性的巨型白色贝壳流线弧形穹顶与湛蓝晴空",
+      "text_color": "dark",
+      "i2v_prompt": "Static locked-off architectural wide shot. Soft white clouds drift slowly across the clean blue sky above the sweeping white shell-like curved glass-and-steel roof dome of Ningbo Grand Theatre, subtle sunlight shimmer on the facade."
+    },
+    {
+      "id": "08",
+      "title_cn": "宁波汤圆",
+      "title_en": "NINGBO TANGYUAN",
+      "chapter": "舌尖乡愁",
+      "duration_sec": 0.85,
+      "arc_subject": "极致微距：一颗白胖温润的水磨黑芝麻汤圆圆润顶部弧线与桂花热气",
+      "text_color": "light",
+      "i2v_prompt": "Static locked-off food macro camera. Delicate wisps of hot steam rise gracefully upward from the smooth translucent white glutinous rice dome of a freshly cooked Ningbo tangyuan dumpling floating with golden osmanthus petals in warm broth."
+    },
+    {
+      "id": "09",
+      "title_cn": "红膏呛蟹",
+      "title_en": "RED-ROE CRAB",
+      "chapter": "舌尖乡愁",
+      "duration_sec": 0.85,
+      "arc_subject": "白瓷圆盘边缘弧线盛着晶莹红亮切块红膏呛蟹与翠绿葱花姜丝",
+      "text_color": "light",
+      "i2v_prompt": "Static locked-off close-up camera. Subtle glistening specular highlight shimmering gently on the translucent glossy amber-red crab roe served neatly inside the curved white porcelain plate rim, warm moody restaurant dining table bokeh above."
+    },
+    {
+      "id": "10",
+      "title_cn": "宁波油赞子",
+      "title_en": "NINGBO YOUZANZI",
+      "chapter": "舌尖乡愁",
+      "duration_sec": 0.8,
+      "arc_subject": "特写：金黄酥脆缀满黑芝麻与海苔碎的宁波油赞子/麻花圆弧堆叠与竹编底",
+      "text_color": "light",
+      "i2v_prompt": "Static locked-off food close-up camera. Faint warm rising heat haze and soft golden bakery light shimmering across the crispy toasted sesame and seaweed crusts of freshly fried golden Ningbo Youzanzi twists arranged in an arc."
+    },
+    {
+      "id": "11",
+      "title_cn": "象山渔村",
+      "title_en": "XIANGSHAN FISHING VILLAGE",
+      "chapter": "舌尖乡愁",
+      "duration_sec": 0.8,
+      "arc_subject": "手工竹编大晒匾弧形边缘盛满银亮晒鱼干，背景金色夕阳东海渔村海岸",
+      "text_color": "dark",
+      "i2v_prompt": "Static locked-off camera. Warm late-afternoon sea breeze gently ruffles coastal grass and golden ocean waves softly shimmer in the blurred East China Sea harbor behind the stationary woven bamboo drying tray filled with silver fish in the foreground."
+    },
+    {
+      "id": "12",
+      "title_cn": "宁波老外滩",
+      "title_en": "NINGBO OLD BUND",
+      "chapter": "山海加速",
+      "duration_sec": 0.75,
+      "arc_subject": "蓝调时刻江北岸复古欧式石雕拱廊/铁艺弧顶，背景百年教堂尖顶与三江灯火",
+      "text_color": "light",
+      "i2v_prompt": "Static locked-off camera at blue hour dusk. Warm historic streetlamps and distant riverside city lights twinkle gently across the water behind the gothic church spire and motionless European stone arch silhouette in the foreground."
+    },
+    {
+      "id": "13",
+      "title_cn": "四明山",
+      "title_en": "SIMING MOUNTAIN",
+      "chapter": "山海加速",
+      "duration_sec": 0.7,
+      "arc_subject": "航拍暮色秋日红枫山谷中四明山最美盘山公路弧形发卡弯与金色车流光轨",
+      "text_color": "light",
+      "i2v_prompt": "Static locked-off overhead aerial timelapse camera. Bright warm golden headlights and red taillights stream smoothly like ribbons of light along the sweeping curved hairpin mountain road winding through vibrant autumn red maple trees on Siming Mountain."
+    },
+    {
+      "id": "14",
+      "title_cn": "琴桥",
+      "title_en": "QIN BRIDGE",
+      "chapter": "山海加速",
+      "duration_sec": 0.65,
+      "arc_subject": "三江口纯白钢结构巨型拱桥弧线与对称斜拉琴弦，纯净蓝天背景",
+      "text_color": "dark",
+      "i2v_prompt": "Static locked-off symmetrical low-angle camera. Crisp white clouds slowly glide behind the monumental white steel arch and harp-like suspension cables of Qin Bridge against a clear azure sky."
+    },
+    {
+      "id": "15",
+      "title_cn": "象山开渔",
+      "title_en": "XIANGSHAN FISHING",
+      "chapter": "山海加速",
+      "duration_sec": 0.65,
+      "arc_subject": "晨雾金光海面上渔民立于木舟抛出完美抛物线弧形大渔网剪影",
+      "text_color": "dark",
+      "i2v_prompt": "Static locked-off silhouette telephoto shot. In slow motion, a wide traditional fishing net gracefully blossoms outward in a perfect sweeping dome arc above a lone fisherman standing in a wooden boat on the misty golden East China Sea."
+    },
+    {
+      "id": "16",
+      "title_cn": "宁波舟山港",
+      "title_en": "NINGBO-ZHOUSHAN PORT",
+      "chapter": "山海加速",
+      "duration_sec": 0.6,
+      "arc_subject": "前景巨型朱红色工业钢缆大滑轮与粗钢索圆弧，背景世界第一大港红色桥吊与集装箱巨轮",
+      "text_color": "dark",
+      "i2v_prompt": "Static locked-off industrial telephoto camera. Heavy steel cable gently tautens over the red iron pulley arc in the foreground while distant giant red gantry cranes smoothly load colorful containers onto a mega cargo ship at Ningbo-Zhoushan Port."
+    },
+    {
+      "id": "17",
+      "title_cn": "杭州湾跨海大桥",
+      "title_en": "HANGZHOU BAY BRIDGE",
+      "chapter": "山海加速",
+      "duration_sec": 0.65,
+      "arc_subject": "海轮船头纯白弧形金属护栏居中构成前景弧线，正前方海天一色对称展开跨海斜拉大桥",
+      "text_color": "dark",
+      "i2v_prompt": "Static locked-off camera mounted symmetrically behind the white curved bow railing of a ship, gentle sparkling sea waves gliding smoothly beneath the monumental twin-tower cable-stayed Hangzhou Bay Bridge spanning the bright horizon."
+    },
+    {
+      "id": "18",
+      "title_cn": "中国·宁波",
+      "title_en": "书藏古今  港通天下",
+      "chapter": "夜景定版",
+      "duration_sec": 4.4,
+      "arc_subject": "璀璨夜色航拍俯视：前景被暖金灯光照亮的巨型圆形建筑穹顶/弧形江岸观景台，背景三江口与东部新城万家灯火",
+      "text_color": "light",
+      "i2v_prompt": "Static locked-off elevated aerial night camera with ultra-subtle steady shimmer. Warm golden floodlights illuminate the grand circular architectural dome arc in the foreground while thousands of skyscrapers, bridges, and river reflections sparkle peacefully across Ningbo Sanjiangkou skyline."
+    }
+  ]
+}
